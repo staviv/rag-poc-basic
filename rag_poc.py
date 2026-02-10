@@ -3,13 +3,10 @@ import re
 from tkinter.messagebox import QUESTION
 import torch
 import docx
-import chromadb
 import requests
 from typing import List, Dict, Any
 from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_classic.retrievers import EnsembleRetriever
-from langchain_community.retrievers import BM25Retriever
 from langchain_core.documents import Document
 
 from rank_bm25 import BM25Okapi
