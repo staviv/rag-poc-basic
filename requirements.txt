@@ -1,3 +1,6 @@
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+--prefer-binary
+
 torch
 requests
 python-docx
@@ -6,3 +9,4 @@ langchain-chroma
 langchain-huggingface
 rank-bm25
 sentence-transformers
+llama-cpp-python
